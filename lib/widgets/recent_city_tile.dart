@@ -22,7 +22,7 @@ class RecentCityTile extends StatelessWidget {
       future: provider.fetchCityWeather(city),
       builder: (_, snapshot) {
         if (!snapshot.hasData) {
-          return ShimmerTile(width: width);   // ✔ Now shimmer widget used
+          return ShimmerTile(width: width);
         }
 
         final data = snapshot.data!;
